@@ -1,24 +1,10 @@
-
-
-\<!-- ===================================================== -->
-
-\<!--                 GITHUB PROFILE README                 -->
-
-\<!-- ===================================================== -->
-
-\<div align="center">
-
 # 👋 Hi, I'm Vraj Suratwala
 
 ### MSc IT | Software Developer | AI & ML Enthusiast | Researcher
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Technology;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;High+Performance+Computing;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Technology;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;High+Performance+Computing;Always+Learning+Something+New)" alt="Typing SVG" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Technology;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;High+Performance+Computing;Always+Learning+Something+New)
 
-\<p>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
-\</p>
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 ---
 
@@ -37,35 +23,25 @@ I'm an MSc IT student and technology enthusiast passionate about building practi
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,php,cs,js](https://skillicons.dev/icons?i=c,cpp,java,python,php,cs,js)" />
-\</p>
+![Skills](https://skillicons.dev/icons?i=c,cpp,java,python,php,cs,js)
 
-### Frontend Development
+**Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,jquery,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,jquery,bootstrap)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,jquery,bootstrap)
 
-### Backend Development
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=dotnet,nodejs,express,django](https://skillicons.dev/icons?i=dotnet,nodejs,express,django)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=dotnet,nodejs,express,django)
 
-### Database & Cloud
+**Database & Cloud**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,azure](https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,azure)" />
-\</p>
+![Database](https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,azure)
 
-### AI, Machine Learning & Tools
+**AI, Machine Learning & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,visualstudio,postman](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,visualstudio,postman)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,visualstudio,postman)
 
 ---
 
@@ -128,27 +104,17 @@ A web-based placement management solution designed to simplify student placement
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-
-\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Activity" />
-
-\</div>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true&area=true)
 
 ---
 
@@ -165,24 +131,14 @@ A web-based placement management solution designed to simplify student placement
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
-\<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:YOUR_EMAIL">
-&#x20; \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-
-\</div>
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 ---
 
-\<div align="center">
-
 ### 💭 "Great things are built one line of code at a time."
 
-**Thanks for visiting my profile! ⭐**
-
-\</div>
+⭐ Thanks for visiting my profile!
