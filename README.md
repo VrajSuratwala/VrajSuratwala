@@ -1,179 +1,188 @@
-# 👋 Hey, I'm Vraj Suratwala
 
-### AI & Full-Stack Developer | Integrated M.Sc. IT | Research & Innovation Enthusiast
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Intelligent+Applications;Exploring+AI%2FML+%26+Deep+Learning;Connecting+Software+with+IoT;Engineering+High-Performance+Systems;Turning+Ideas+into+Innovation" alt="Typing SVG"/>
-</p>
+\<!-- ===================================================== -->
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VrajSuratwala&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/VrajSuratwala?style=for-the-badge&color=blue&label=FOLLOWERS"/>
-</p>
+\<!--                 GITHUB PROFILE README                 -->
 
-<p align="center">
-  <a href="https://github.com/VrajSuratwala">GitHub</a> •
-  <a href="https://www.linkedin.com/in/vraj-suratwala">LinkedIn</a> •
-  <a href="mailto:suratwalavraj9804@gmail.com">Email</a>
-</p>
+\<!-- ===================================================== -->
 
----
+\<div align="center">
 
-## 🧑‍💻 About Me
+# 👋 Hi, I'm Vraj Suratwala
 
-I'm an **Integrated M.Sc. IT student at Veer Narmad South Gujarat University**, passionate about developing intelligent, scalable, and impactful technology solutions.
+### MSc IT | Software Developer | AI & ML Enthusiast | Researcher
 
-My interests span Artificial Intelligence, Machine Learning, High-Performance Computing, Internet of Things, and Full-Stack Development.
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Technology;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;High+Performance+Computing;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Technology;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning;High+Performance+Computing;Always+Learning+Something+New)" alt="Typing SVG" />
 
-I enjoy transforming research concepts into practical applications through software engineering, intelligent automation, and hardware integration.
+\<p>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
+\</p>
 
-- 🧠 Exploring Artificial Intelligence, ML & Deep Learning.
-- ⚡ Developing resource-aware computing and HPC solutions.
-- 💻 Building full-stack web applications and backend systems.
-- 🔌 Working with IoT and embedded technologies.
-- 🔬 Interested in research, innovation, and scientific publications.
-
-> "Think beyond boundaries. Build with purpose. Innovate for impact."
+\</div>
 
 ---
 
-## ⚙️ Technical Arsenal
+## 🚀 About Me
+
+I'm an MSc IT student and technology enthusiast passionate about building practical, innovative, and research-driven software solutions.
+
+- 🎓 Pursuing Master of Science in Information Technology.
+- 💻 Interested in Full Stack Development, AI/ML, and Cloud Technologies.
+- 🧠 Exploring High Performance Computing and intelligent resource scheduling.
+- 🔬 Interested in research, innovation, and emerging technologies.
+- 🏆 Participated in technical competitions, research, and innovation initiatives.
+- 🌱 Always learning, experimenting, and building something new.
+
+---
+
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,php,js,java,kotlin"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,php,cs,js](https://skillicons.dev/icons?i=c,cpp,java,python,php,cs,js)" />
+\</p>
 
-### Frameworks & Technologies
+### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,dotnet,django,flutter,tensorflow,pytorch"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,jquery,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,jquery,bootstrap)" />
+\</p>
 
-### Databases & Cloud
+### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,sqlite,aws"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=dotnet,nodejs,express,django](https://skillicons.dev/icons?i=dotnet,nodejs,express,django)" />
+\</p>
 
-### Development Tools
+### Database & Cloud
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,arduino,postman"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,azure](https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,azure)" />
+\</p>
 
-**Additional Expertise:** CUDA · REST APIs · Entity Framework · Embedded C · IoT · Data Visualization · Machine Learning · Data Analytics
+### AI, Machine Learning & Tools
 
----
-
-## 💼 Professional Experience
-
-### Comnet Development India
-**Software Development Intern | June 2025 – Completed**
-
-- Contributed to AI-assisted web application development.
-- Worked on frontend and backend integration, REST APIs, and database operations.
-- Gained hands-on experience in application architecture and industry development workflows.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,visualstudio,postman](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,visualstudio,postman)" />
+\</p>
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Experience
 
-### 🧠 Scribe-Right
-**ML-Based Assistive Writing & Rehabilitation System**
+### Software Development Intern — Comnet Development India
 
-An IoT-enabled assistive writing solution combining machine learning and handwriting analysis to support writing rehabilitation.
+**Internship Completed**
 
-`Python` `TensorFlow` `ESP8266` `IoT` `Firebase` `Flutter`
+- Worked on software development using React.js and .NET technologies.
+- Gained practical experience with APIs, MVC architecture, and Entity Framework.
+- Worked with Stripe payment integration.
+- Improved skills in application development, debugging, and backend integration.
 
-### ⚡ IR-DTS-HPC
-**Intelligent Resource-aware Dynamic Task Scheduling for High-Performance Computing**
+---
 
-A research-driven HPC framework for brain MRI classification that dynamically distributes deep learning inference tasks across CPU and GPU resources using adaptive scheduling.
+## 💡 Featured Projects
 
-`Python` `PyTorch` `CUDA` `Streamlit` `Plotly` `Pandas`
+### 1. 🖊️ Scribe-Right — ML-Based Assistive Writing & Rehabilitation System
 
-### ✈️ Blinktrip
-**AI-Powered Travel Planning Platform**
+An IoT-enabled assistive writing solution designed to support individuals with writing difficulties through intelligent handwriting analysis and rehabilitation-focused technology.
 
-An intelligent travel platform designed to simplify trip planning through AI-assisted recommendations and personalized itinerary generation.
+**Technologies:** Python · Machine Learning · TensorFlow · ESP8266 · IoT · Firebase · Flutter
 
-`React.js` `ASP.NET Core` `Entity Framework` `PostgreSQL` `Node.js`
+### 2. 🧠 IR-DTS-HPC — Intelligent Resource-aware Dynamic Task Scheduling for HPC
 
-### 🛒 Homemade Heaven
-**E-Commerce Platform for Small-Scale Sellers**
+A research-driven HPC framework for brain MRI classification that dynamically schedules deep learning inference tasks across CPU and GPU resources using resource-aware scheduling and adaptive feedback.
 
-An online marketplace helping small-scale sellers showcase homemade products with product discovery, comparison, and integrated payment functionality.
+**Technologies:** Python · PyTorch · CUDA · Streamlit · Plotly · Pandas
 
-`PHP` `JavaScript` `jQuery` `MySQL` `Razorpay`
+### 3. ✈️ Blinktrip — AI-Powered Travel Planning Platform
 
-### 🏫 Placement Management System
-**Smart Campus Placement Management**
+An intelligent travel planning platform designed to generate personalized travel experiences, recommendations, and itineraries with AI-assisted trip planning.
 
-A web-based solution that streamlines student filtering, placement records, and company access through department-level management.
+**Technologies:** React.js · ASP.NET Core · Entity Framework · PostgreSQL · Node.js
 
-`MongoDB` `Express.js` `React.js` `Node.js` `Cloudinary`
+### 4. 🏡 Homemade Heaven — E-Commerce Platform
+
+An e-commerce platform designed to help small-scale sellers showcase and sell their homemade products through an online marketplace.
+
+**Technologies:** PHP · JavaScript · jQuery · MySQL · Razorpay
+
+### 5. 🎓 Placement Management System
+
+A web-based placement management solution designed to simplify student placement activities, company interactions, and recruitment-related processes.
+
+**Technologies:** MongoDB · Express.js · React.js · Node.js · Cloudinary
 
 ---
 
 ## 🏆 Achievements & Recognition
 
-- 🏅 **Patent Registered (2025):** Pen for Assistive Writing – Scribe-Right.
-- 📄 **Research Paper Accepted:** Discover Public Health – IoT in Healthcare.
-- 🏆 **Best Technical Presentation:** e-Yantra, IIT Bombay.
-- 🥇 **Hackathon Winner:** VNSGU, 2025.
-- 🎖️ **Government of Gujarat Appreciation:** Recognition for Scribe-Right.
+- 📜 **Patent Registered (2025):** Pen for Assistive Writing — Scribe-Right.
+- 🔬 **Research Paper Accepted:** Discover Public Health — Research on IoT in Healthcare.
+- 🥇 **Best Technical Presentation:** e-Yantra, IIT Bombay.
+- 🏆 **Hackathon Winner:** VNSGU 2025.
+- 🏅 **Appreciation:** Government of Gujarat.
 
 ---
 
-## 📊 GitHub Dashboard
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VrajSuratwala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VrajSuratwala&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+\<div align="center">
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=VrajSuratwala&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
 
-### 📈 Contribution Activity
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VrajSuratwala&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity"/>
-</p>
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+
+\</div>
 
 ---
 
-## 🌱 Currently Exploring
+## 📈 Contribution Activity
 
-- Advanced Machine Learning & Deep Learning
-- Generative AI and Intelligent Applications
-- High-Performance Computing & Parallel Processing
-- Cloud Computing & Backend Architecture
-- Research Methodology and Scientific Publications
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub Contribution Activity" />
+
+\</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning and Neural Networks
+- High Performance Computing
+- Cloud Computing and Distributed Systems
+- Research Methodology and Innovation
+- Modern Full Stack Development
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="mailto:suratwalavraj9804@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vraj-suratwala">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/VrajSuratwala">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<div align="center">
 
-<p align="center">
-  <i>Building today. Innovating for tomorrow.</i>
-</p>
+\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-<p align="center">
-  <sub>© 2026 Vraj Suratwala | Crafted with passion and code.</sub>
-</p>
+\<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<a href="mailto\:YOUR_EMAIL">
+&#x20; \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💭 "Great things are built one line of code at a time."
+
+**Thanks for visiting my profile! ⭐**
+
+\</div>
